@@ -1,0 +1,39 @@
+# --- Maven / compilados ---
+target/
+*.class
+*.jar
+*.war
+*.zip
+
+# --- Configuración local con credenciales ---
+src/main/resources/db.properties
+.env
+
+# --- Datos y logs generados en ejecución (ObjectDB) ---
+*.odb
+*.odb$
+log/
+*.log
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+out/
+
+# --- Eclipse ---
+.classpath
+.project
+.settings/
+bin/
+
+# --- VS Code ---
+.vscode/
+
+# --- Herramientas locales ---
+.claude/
+CLAUDE.md
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,15 @@
+# Copia este archivo como db.properties y rellena tus datos.
+# Las variables de entorno DB_URL, DB_USERNAME y DB_PASSWORD tienen prioridad sobre estos valores.
+
+# Conexión MySQL
+db.url=jdbc:mysql://localhost:3306/programacion?useSSL=false&serverTimezone=UTC
+db.username=tu_usuario
+db.password=tu_password
+
+# Pool HikariCP
+# Número máximo de conexiones activas en el pool
+hikari.maximumPoolSize=5
+# Tiempo máximo (ms) de espera para obtener una conexión
+hikari.connectionTimeout=30000
+# Tiempo (ms) que una conexión puede estar inactiva antes de cerrarse
+hikari.idleTimeout=600000
